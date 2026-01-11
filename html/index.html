@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FiveM Loading Screen</title>
+    <linkpreconnect href="https://fonts.googleapis.com">
+        <linkpreconnect href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+                rel="stylesheet">
+            <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="background">
+        <img id="bgImage" alt="background" />
+        <div id="overlay"></div>
+    </div>
+
+    <aside id="sidebar">
+        <div class="sidebar-header">
+            <h1 id="server-name">SERVER NAME</h1>
+            <p id="welcome-message">Welcome message goes here.</p>
+        </div>
+
+        <div id="sidebar-content" class="info-list">
+        </div>
+    </aside>
+
+    <div id="loading-container">
+        <div class="loading-status">
+            <div class="spinner"></div>
+            <h2>LOADING ASSETS...</h2>
+        </div>
+        <div id="hint">Press SPACE to toggle sound</div>
+    </div>
+
+    <div id="credits" style="display:none;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="feather feather-music">
+            <path d="M9 18V5l12-3v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+        <span id="trackName">Unknown Track</span>
+    </div>
+
+    <audio id="music" crossorigin="anonymous" preload="auto" loop></audio>
+
+    <script src="../config.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
